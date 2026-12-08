@@ -47,8 +47,8 @@
     "globalMetadataFiles": [],
     "globalMetadata": {
       "_appName": "ReFreSH.MobileSuit",
-      "_appLogoPath": "images/logo_docfx.png",
-      "_appFaviconPath": "images/logo.png",
+      "_appLogoPath": "images/ReFreSH-logo-integrated.svg",
+      "_appFaviconPath": "images/ReFreSH-logo-integrated.svg",
       "_enableSearch": true
     },
     "fileMetadataFiles": [],

@@ -1,5 +1,5 @@
 <div  align=center>
-    <img src="https://raw.githubusercontent.com/HIT-ReFreSH/MobileSuit/main/images/logo.png" width = 30% height = 30%  />
+    <img src="images/ReFreSH-logo-integrated.svg" width="30%" alt="ReFreSH club logo" />
 </div>
 
 # HitRefresh.MobileSuit
